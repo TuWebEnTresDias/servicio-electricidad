@@ -86,7 +86,7 @@ h1 span { display: block; color: #779d12; }
 .section-heading h2, .work-heading h2, .details h2 { margin-bottom: 0; font-size: clamp(2.45rem, 4.5vw, 4.4rem); line-height: 1.08; }
 .section-heading > p:last-child { max-width: 320px; justify-self: end; margin-bottom: 4px; color: #b5c0b7; font-size: .9rem; }
 .service-grid { max-width: var(--max); margin: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-.service-card { position: relative; min-height: 360px; padding: 26px 23px; overflow: hidden; isolation: isolate; background: #1b2a26; border: 1px solid #34433e; transition: transform .2s; }
+.service-card { box-shadow: 0 10px 22px rgba(0, 0, 0, .24); position: relative; min-height: 360px; padding: 26px 23px; overflow: hidden; isolation: isolate; background: #1b2a26; border: 1px solid #34433e; transition: transform .2s; }
 .service-card::after { content: ""; position: absolute; z-index: -1; inset: 25% 0 0; background: linear-gradient(180deg, transparent 0%, rgba(10, 20, 17, .94) 100%); }
 .service-card:hover { transform: translateY(-3px); }
 .service-card .service-image { position: absolute; z-index: -2; inset: 0; height: 100%; object-fit: cover; transition: transform .45s ease; }
