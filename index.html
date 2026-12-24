@@ -23,6 +23,23 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","@id":"https://servicio-de-electricidad-sc.com/#business","name":"SC Servicio Electricidad","url":"https://servicio-de-electricidad-sc.com/","telephone":"+5491153448736","description":"Instalaciones, reparaciones y mantenimiento eléctrico en Capital Federal."}</script>
   <link rel="stylesheet" href="./site-analytics.css">
   <script src="./site-analytics.js" defer></script>
+<style id="tw3-ux-20261224">/* Contacto móvil rápido: enlaces directos, sin dependencias. */
+.tw3-urgent-contact{display:none}
+@media(max-width:767px){
+  html{scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom, 0px))}
+  body{padding-bottom:calc(84px + env(safe-area-inset-bottom, 0px))}
+  .mobile-contact-bar{display:none!important}
+  .tw3-urgent-contact{position:fixed;inset-inline:12px;bottom:calc(10px + env(safe-area-inset-bottom, 0px));z-index:35;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.22);font-family:inherit;align-items:stretch;isolation:isolate}
+  .tw3-urgent-contact>a{display:flex;align-items:center;justify-content:center;min-height:56px;min-width:0;padding:8px 5px;color:#fff;text-align:center;font-size:clamp(12px,3.65vw,15px);line-height:1.3;font-weight:750;text-decoration:none;white-space:nowrap;touch-action:manipulation;transition:filter 160ms ease-out}
+  .tw3-urgent-contact>.tw3-urgent-call{background:#13201d;border-radius:16px 0 0 16px}
+  .tw3-urgent-contact>.tw3-urgent-wa{background:#1b7565;border-radius:0 16px 16px 0}
+  .tw3-urgent-contact>a:active{filter:brightness(.85)}
+  .tw3-urgent-contact>a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+  body:has(:is(input,textarea,select):focus) .tw3-urgent-contact,body:has(:is(.menu-toggle,.header__burger)[aria-expanded="true"]) .tw3-urgent-contact{visibility:hidden;pointer-events:none}
+  .tw3-consent-panel:not([hidden]){position:static;inset:auto;max-width:none;width:calc(100% - 24px);margin:12px auto;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.tw3-urgent-contact>a{transition:none!important}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
@@ -167,12 +184,14 @@
     </section>
   </main>
 
-  <nav class="mobile-contact-bar" aria-label="Contacto rápido">
-    <a href="https://wa.me/5491153448736?text=Hola%2C%20quer%C3%ADa%20hacer%20una%20consulta%20el%C3%A9ctrica." target="_blank" rel="noopener noreferrer">WHATSAPP</a>
-    <a href="tel:+5491153448736">LLAMAR</a>
-  </nav>
+  
 
   <footer class="site-footer"><a class="footer-brand" href="#inicio">SC <span>Servicio Electricidad</span></a><p>Trabajos eléctricos · Capital Federal</p><a href="#horarios">Ver horarios <span aria-hidden="true">↑</span></a><small>© <span id="current-year">2026</span> SC Servicio Electricidad</small></footer>
   <script src="./script.js" defer></script>
+
+  <nav class="tw3-urgent-contact" aria-label="Contacto rápido">
+    <a class="tw3-urgent-call" href="tel:+5491153448736" aria-label="Llamar al +54 9 11 5344-8736">+54 9 11 5344-8736</a>
+    <a class="tw3-urgent-wa" href="https://wa.me/5491153448736" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp" data-cta-location="floating">WhatsApp</a>
+  </nav>
 </body>
 </html>
